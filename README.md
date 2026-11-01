@@ -13,11 +13,12 @@ This repository implements the **SPHY Formalism** for topological energy transpo
 The SPHY deterministic engine isolates the field operator from stochastic perturbations by mapping observables to conserved topological invariants.
 
 ### 1. Localized Metric Tension & Gravitational Potential
+
 The gravitational potential $\Phi_{\mathrm{grav}}(r)$ surrounding the sub-nanometer soliton core ($r_c = 0.5\text{ \AA}$) is defined via a non-linear topological kernel $\mathcal{K}_{\text{top}}$:
 
-
-$$\Phi_{\text{grav}}(r) = - \frac{G\, m_{\text{sol}}}{\sqrt{r^2 + r_c^2}} \left[ 1 + \Xi_{\mathrm{grav}} \cdot \mathcal{K}_{\text{top}}(r / r_c) \right]$$
-
+$$
+\Phi_{\text{grav}}(r) = - \frac{G\, m_{\text{sol}}}{\sqrt{r^2 + r_c^2}} \left[ 1 + \Xi_{\mathrm{grav}} \cdot \mathcal{K}_{\text{top}}(r / r_c) \right]
+$$
 where $\Xi_{\mathrm{grav}} = \frac{\phi}{\alpha} \approx 221.7378$ ($\phi$: Golden Ratio, $\alpha$: Fine-Structure Constant).
 
 ### 2. Vacuum Vorticity & Unified Poynting Energy Flux
